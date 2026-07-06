@@ -12,24 +12,60 @@ CareerMate AI addresses this by bringing these capabilities into one intelligent
 
 ---
 
-## ✨ Features
+## ## ✨ Features
 
-### 📚 30-Day DSA Study Planner
-- Generates a structured DSA preparation roadmap.
-- Covers important placement topics including Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, and more.
+### 📚 Study Planner
+Generates a structured 30-day DSA preparation roadmap covering topics such as:
+
+- Arrays & Strings
+- Hashing
+- Two Pointers
+- Sliding Window
+- Stack & Queue
+- Linked Lists
+- Binary Search
+- Trees
+- Graphs
+- Dynamic Programming
+- Revision
+
+---
 
 ### 📄 Resume Reviewer
-- Reviews resume content.
-- Suggests improvements.
-- Recommends stronger action verbs.
-- Encourages measurable achievements.
+
+Reviews a student's resume and provides suggestions including:
+
+- Strong action verbs
+- Quantifying achievements
+- Highlighting technical projects
+- Mentioning technologies used
+- Adding GitHub and LinkedIn profiles
+- Keeping the resume concise
+
+---
 
 ### 🎤 Interview Coach
-- Generates mock interview questions.
-- Supports multiple difficulty levels.
-- Simulates interview practice.
-- Provides preparation tips and feedback.
 
+Generates mock interview questions based on the selected topic and difficulty level.
+
+Provides interview guidance including:
+
+- Thought process explanation
+- Brute-force to optimized solutions
+- Time and space complexity discussion
+- Clean coding practices
+
+---
+
+### 🧠 Interactive Mock Interview
+
+Simulates an interview session by:
+
+- Asking technical questions
+- Accepting user answers
+- Providing structured feedback
+- Scoring responses
+- Moving through multiple interview rounds
 ---
 
 ## 🏗️ System Architecture
