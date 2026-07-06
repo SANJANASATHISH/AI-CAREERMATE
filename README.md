@@ -1,92 +1,164 @@
-# careermate-ai
+# 🚀 CareerMate AI – AI-Powered Placement Preparation Assistant
 
-Simple ReAct agent
-Agent generated with `agents-cli` version `1.0.0`
+CareerMate AI is an AI-powered placement preparation assistant built using the Google Agents Development Kit (ADK) and the Google Gemini API. It helps students prepare for software engineering placements by providing structured study plans, resume reviews, and mock interview practice through an intelligent agent interface.
 
-## Project Structure
+---
+
+## 📌 Problem Statement
+
+Preparing for software engineering placements involves multiple tasks such as learning Data Structures & Algorithms (DSA), creating an effective resume, and practicing technical interviews. Students often rely on different platforms and lack a single assistant that can guide them throughout the preparation process.
+
+CareerMate AI addresses this by bringing these capabilities into one intelligent assistant.
+
+---
+
+## ✨ Features
+
+### 📚 30-Day DSA Study Planner
+- Generates a structured DSA preparation roadmap.
+- Covers important placement topics including Arrays, Linked Lists, Trees, Graphs, Dynamic Programming, and more.
+
+### 📄 Resume Reviewer
+- Reviews resume content.
+- Suggests improvements.
+- Recommends stronger action verbs.
+- Encourages measurable achievements.
+
+### 🎤 Interview Coach
+- Generates mock interview questions.
+- Supports multiple difficulty levels.
+- Simulates interview practice.
+- Provides preparation tips and feedback.
+
+---
+
+## 🏗️ System Architecture
+
+```
+                User
+                  │
+                  ▼
+         CareerMate AI Agent
+                  │
+        Google Gemini API
+                  │
+     ┌──────────┼──────────┐
+     ▼          ▼          ▼
+Study Planner Resume Review Interview Coach
+```
+
+---
+
+## 🛠️ Technologies Used
+
+- Python
+- Google Agents Development Kit (ADK)
+- Google Gemini API
+- FastAPI
+- Git & GitHub
+
+---
+
+## 📂 Project Structure
 
 ```
 careermate-ai/
-├── app/         # Core agent code
-│   ├── agent.py               # Main agent logic
-│   ├── fast_api_app.py        # FastAPI Backend server
-│   └── app_utils/             # App utilities and helpers
-├── tests/                     # Unit, integration, and load tests
-├── GEMINI.md                  # AI-assisted development guide
-└── pyproject.toml             # Project dependencies
+│
+├── app/
+│   ├── agent.py
+│   ├── fast_api_app.py
+│   └── app_utils/
+│
+├── tests/
+├── README.md
+├── pyproject.toml
+├── agents-cli-manifest.yaml
+├── GEMINI.md
+└── Dockerfile
 ```
 
-> 💡 **Tip:** Use [Antigravity CLI](https://antigravity.google/) for AI-assisted development - project context is pre-configured in `GEMINI.md`.
+---
 
-## Requirements
+## 🚀 Installation
 
-Before you begin, ensure you have:
-- **uv**: Python package manager (used for all dependency management in this project) - [Install](https://docs.astral.sh/uv/getting-started/installation/) ([add packages](https://docs.astral.sh/uv/concepts/dependencies/) with `uv add <package>`)
-- **agents-cli**: Agents CLI - Install with `uv tool install google-agents-cli`
-- **Google Cloud SDK**: For GCP services - [Install](https://cloud.google.com/sdk/docs/install)
-
-
-## Quick Start
-
-Install `agents-cli` and its skills if not already installed:
+Clone the repository:
 
 ```bash
-uvx google-agents-cli setup
+git clone https://github.com/SANJANASATHISH/AI-CAREERMATE.git
+cd AI-CAREERMATE
 ```
 
-Install required packages:
+Install dependencies:
 
 ```bash
 agents-cli install
 ```
 
-Test the agent with a local web server:
+Configure your Google Gemini API key by creating a `.env` file:
+
+```env
+GOOGLE_API_KEY=YOUR_API_KEY
+```
+
+Run the application:
 
 ```bash
 agents-cli playground
 ```
 
-You can also use features from the [ADK](https://adk.dev/) CLI with `uv run adk`.
+---
 
-## Commands
+## 💡 Example Prompts
 
-| Command              | Description                                                                                 |
-| -------------------- | ------------------------------------------------------------------------------------------- |
-| `agents-cli install` | Install dependencies using uv                                                         |
-| `agents-cli playground` | Launch local development environment                                                  |
-| `agents-cli lint`    | Run code quality checks                                                               |
-| `agents-cli eval`    | Evaluate agent behavior (generate, grade, analyze, and more — see `agents-cli eval --help`) |
-| `uv run pytest tests/unit tests/integration` | Run unit and integration tests                                                        || [A2A Inspector](https://github.com/a2aproject/a2a-inspector) | Launch A2A Protocol Inspector                                                        |
+### Study Planner
 
-## 🛠️ Project Management
+```
+Create a 30-day DSA study plan.
+```
 
-| Command | What It Does |
-|---------|--------------|
-| `agents-cli scaffold enhance` | Add CI/CD pipelines and Terraform infrastructure |
-| `agents-cli infra cicd` | One-command setup of entire CI/CD pipeline + infrastructure |
-| `agents-cli scaffold upgrade` | Auto-upgrade to latest version while preserving customizations |
+### Resume Review
+
+```
+Review my resume.
+
+I am a Computer Science student.
+I know Java and Python.
+Built a Library Management System.
+Solved 150 LeetCode problems.
+```
+
+### Interview Coach
+
+```
+Start a mock interview on Arrays.
+```
 
 ---
 
-## Development
+## ⚠️ Note
 
-Edit your agent logic in `app/agent.py` and test with `agents-cli playground` - it auto-reloads on save.
+This project uses the Google Gemini API. A valid API key is required to access AI features. Free-tier API usage is subject to Google's quota and rate limits.
 
-## Deployment
+---
 
-```bash
-gcloud config set project <your-project-id>
-agents-cli deploy
-```
+## 🎯 Future Enhancements
 
-To add CI/CD and Terraform, run `agents-cli scaffold enhance`.
-To set up your production infrastructure, run `agents-cli infra cicd`.
+- Voice-based interview practice
+- ATS Resume Scoring
+- Company-specific interview preparation
+- Coding challenge evaluation
+- Student progress dashboard
 
-## Observability
+---
 
-Built-in telemetry exports to Cloud Trace, BigQuery, and Cloud Logging.
+## 👩‍💻 Author
 
-## A2A Inspector
+**Sanjana Sathish**
 
-This agent supports the [A2A Protocol](https://a2a-protocol.org/). Use the [A2A Inspector](https://github.com/a2aproject/a2a-inspector) to test interoperability.
-See the [A2A Inspector docs](https://github.com/a2aproject/a2a-inspector) for details.
+GitHub: https://github.com/SANJANASATHISH
+
+---
+
+## 📄 License
+
+This project was developed for educational purposes and AI placement preparation.
